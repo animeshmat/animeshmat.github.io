@@ -1,80 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description"
         content="Animesh Mathur - Game Developer with 5+ years of experience in PlayCanvas, JavaScript, Unity and gameplay programming.">
-
-    <meta name="author" content="Animesh Mathur">
-
+    <meta name="theme-color" content="#0b1120">
     <title>Animesh Mathur | Game Developer Portfolio</title>
-
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <span class="logo-icon">AM.</span>
+                <span>Game Developer</span>
+            </a>
+            <button
+                class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-links">
 
-    <!-- NAVIGATION -->
-    <header class="navbar">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-        <a href="#home" class="logo">AM<span>.</span></a>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#project">Project</a>
-            <a href="#technical">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#about">About</a>
-            <a href="#contact" class="nav-contact">Contact</a>
-        </nav>
-
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
-
 
     <main>
 
         <!-- HERO SECTION -->
-        <section class="hero" id="home">
 
-            <div class="hero-content">
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+                <div class="availability">
+                    <span class="availability-dot"></span>
+                    Game Developer Portfolio
+                </div>
 
-                <p class="eyebrow">GAME DEVELOPER</p>
+                <p class="hero-kicker">
+                    PLAYCANVAS · UNITY · JAVASCRIPT · C#
+                </p>
 
                 <h1>
-                    Building Games.<br>
-                    Creating Experiences.
+                    Building interactive
+                    <span>game experiences.</span>
                 </h1>
 
                 <p class="hero-description">
-                    I'm Animesh Mathur, a Game Developer with
-                    5+ years of game development experience
-                    and 11+ years of overall professional
-                    experience. My primary expertise is in
-                    developing browser-based 3D games using
-                    PlayCanvas and JavaScript, with experience
-                    in gameplay programming, interactive
-                    systems, responsive UI, physics-based
-                    interactions and performance optimization.
-                    I also work with Unity and am currently
+                    I'm Animesh Mathur, a Game Developer with 5+ years of game development experience
+                    and 11+ years of overall professional experience. My primary expertise is in
+                    developing browser-based 3D games using PlayCanvas and JavaScript, with experience
+                    in gameplay programming, interactive systems, responsive UI, physics-based
+                    interactions and performance optimization. I also work with Unity and am currently
                     expanding my Unreal Engine and C++ skills.
                 </p>
 
-                <div class="hero-buttons">
-
-                    <a href="#project" class="button primary">
-                        Explore My Project
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        Explore My Projects
+                        <span>→</span>
                     </a>
 
-                    <a href="downloads/Animesh-Mathur-Resume.pdf" class="button secondary" download>
+                    <a href="downloads/Animesh-Mathur-Resume.pdf" class="btn btn-outline" download>
                         Download Résumé
+                        <span>↓</span>
                     </a>
-
                 </div>
 
-                <div class="hero-tech">
+                <div class="hero-stats">
                     <span>PlayCanvas</span>
                     <span>JavaScript</span>
                     <span>Unity</span>
@@ -82,576 +89,662 @@
                     <span>Unreal Engine</span>
                     <span>C++</span>
                 </div>
-
             </div>
-
         </section>
 
+        <!-- FEATURED PROJECTS -->
 
-        <!-- FEATURED PROJECT -->
-        <section class="section" id="project">
+        <section class="section projects-section"
+                 id="projects">
 
-            <div class="section-heading">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">
+                        SELECTED WORK
+                    </p>
+                    <h2>Featured Projects<span>.</span></h2>
+                    <p>
+                        Explore my personal and professional game development projects.
+                    </p>
+                </div>
 
-                <p class="eyebrow">FEATURED PROJECT</p>
+                <!-- ENGINE TABS -->
 
-                <h2>Yahtzee 3D</h2>
+                <div class="engine-tabs"
+                     role="tablist"
+                     aria-label="Game engine projects">
 
-                <p>
-                    A physics-based 3D dice strategy game
-                    developed using Unity and C#.
-                </p>
+                    <button
+                        class="engine-tab active" id="unity-tab"
+                        role="tab" aria-selected="true"
+                        aria-controls="unity-panel"
+                        tabindex="0" data-engine="unity">
 
-            </div>
+                        <span class="tab-symbol">U</span>
+
+                        <span>Unity<small>Personal Projects</small></span>
+                    </button>
+
+                    <button
+                        class="engine-tab" id="playcanvas-tab"
+                        role="tab" aria-selected="false"
+                        aria-controls="playcanvas-panel"
+                        tabindex="-1" data-engine="playcanvas">
+
+                        <span class="tab-symbol playcanvas-symbol">P</span>
+
+                        <span>PlayCanvas<small>Professional Projects</small></span>
+                    </button>
+                </div>
 
 
-            <div class="featured-project">
+            <!-- UNITY PROJECT TAB -->
 
-                <div class="featured-image">
+                <div class="engine-panel" id="unity-panel"
+                    role="tabpanel" aria-labelledby="unity-tab"
+                    tabindex="0">
 
-                    <div class="screenshot-gallery">
+                    <!-- UNITY FEATURED PROJECT -->
 
-                        <img src="images/yahtzee-main.png" alt="Yahtzee 3D main gameplay" class="main-screenshot">
+                    <div class="project-layout">
+                        <div class="project-content">
+                            <div class="project-label">
+                                <span class="status-dot"></span>
+                                PERSONAL UNITY PROJECT
+                            </div>
 
-                        <div class="screenshot-thumbnails">
+                            <h3>Yahtzee 3D<span>.</span></h3>
 
-                            <img src="images/yahtzee-dice-selection.png" alt="Yahtzee 3D dice selection">
+                            <p class="project-description">
+                                Originally developed in Unity 2019 and subsequently migrated 
+                                to Unity 6.6, Yahtzee 3D is a physics-based dice game inspired
+                                by the classic Yahtzee game, featuring interactive dice 
+                                selection, reroll mechanics, combination-based scoring and 
+                                game-state management.
+                            </p>
 
-                            <img src="images/yahtzee-scorecard.png" alt="Yahtzee 3D scorecard">
+                            <div class="project-tags">
+                                <span>Unity</span>
+                                <span>C#</span>
+                                <span>3D</span>
+                                <span>Physics</span>
+                                <span>Gameplay Programming</span>
+                            </div>
 
+                            <div class="project-details-grid">
+                                <div>
+                                    <span>ENGINE</span>
+                                    <strong>Unity 6.6</strong>
+                                </div>
+                                <div>
+                                    <span>LANGUAGE</span>
+                                    <strong>C#</strong>
+                                </div>
+                                <div>
+                                    <span>PLATFORM</span>
+                                    <strong>Desktop Web</strong>
+                                </div>
+                                <div>
+                                    <span>PROJECT TYPE</span>
+                                    <strong>Personal</strong>
+                                </div>
+                            </div>
+
+                            <div class="project-actions">
+                                <a href="https://animeshmat.itch.io/yahtzee-3d"
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="btn btn-primary">Play Game
+                                    <span>↗</span>
+                                </a>
+
+                                <a href="https://github.com/animeshmat/Yahtzee-3D"
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="btn btn-outline">Source Code
+                                    <span>↗</span>
+                                </a>
+                            </div>
+
+                            <p class="platform-note">
+                                <strong>Platform & Controls:</strong>
+                                Currently optimized for desktop browsers using mouse controls.
+                                Mobile and touch controls are planned for a future update.
+                            </p>
                         </div>
 
+                        <div class="project-visual">
+                            <div class="visual-label">
+                                <span class="visual-dot"></span>
+                                GAME PREVIEW
+                            </div>
+
+                            <img
+                                src="images/yahtzee-main.png"
+                                alt="Yahtzee 3D gameplay preview"
+                                loading="lazy">
+
+                            <div class="visual-footer">
+                                <span>YAHTZEE 3D</span>
+                                <span>UNITY PROJECT</span>
+                            </div>
+                        </div>
                     </div>
 
+                    <!-- UNITY TECHNICAL DETAILS -->
+
+                    <div class="technical-section">
+                        <div class="subsection-heading">
+                            <p class="section-kicker">
+                                UNDER THE HOOD
+                            </p>
+
+                            <h3>Gameplay & Technical Features</h3>
+                        </div>
+
+                        <div class="feature-grid">
+                            <article class="feature-card">
+                                <h4>Physics-Based Dice</h4>
+                                <p>
+                                    Five physics-driven dice with interactive throwing and
+                                    individual dice selection.
+                                </p>
+                            </article>
+
+                            <article class="feature-card">
+                                <h4>Dice Selection & Rerolls</h4>
+                                <p>
+                                    Hold selected dice and reroll the remaining dice with up 
+                                    to three throws per turn.
+                                </p>
+                            </article>
+
+                            <article class="feature-card">
+                                <h4>Scoring System</h4>
+                                <p>
+                                    Combination-based scoring, scorecard updates and gameplay 
+                                    score management.
+                                </p>
+                            </article>
+
+                            <article class="feature-card">
+                                <h4>Game-State Management</h4>
+                                <p>
+                                    Turn progression, gameplay flow, scoring transitions and 
+                                    round management.
+                                </p>
+                            </article>
+
+                            <article class="feature-card">
+                                <h4>Interactive UI</h4>
+                                <p>
+                                    Dice selection feedback, scorecard interaction and gameplay 
+                                    interface.
+                                </p>
+                            </article>
+
+                            <article class="feature-card">
+                                <h4>Engine Migration</h4>
+                                <p>
+                                    Legacy Unity project migration from Unity 2019 to Unity 6.6,
+                                    including AI-assisted compatibility updates.
+                                </p>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- UNITY MEDIA SECTION -->
+
+                    <div class="media-section">
+                        <div class="subsection-heading">
+                            <p class="section-kicker">
+                                GAMEPLAY SHOWCASE
+                            </p>
+                            <h3>See It In Action<span>.</span></h3>
+                            <p>
+                                Explore gameplay footage and screenshots from Yahtzee 3D.
+                            </p>
+                        </div>
+
+                        <div class="video-container">
+                            <video
+                                controls
+                                preload="none"
+                                playsinline
+                                poster="images/yahtzee-main.png">
+
+                                <source
+                                    src="videos/yahtzee-gameplay.mp4"
+                                    type="video/mp4">
+
+                                Your browser does not support HTML video.
+                            </video>
+                        </div>
+
+                        <div class="screenshot-heading">
+                            <h4>Game Screenshots</h4>
+                        </div>
+
+                        <div class="screenshot-grid">
+                            <figure>
+                                <img
+                                    src="images/yahtzee-main.png"
+                                    alt="Yahtzee main gameplay"
+                                    loading="lazy">
+                                <figcaption>
+                                    Main Gameplay
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img
+                                    src="images/yahtzee-dice-selection.png"
+                                    alt="Yahtzee dice selection"
+                                    loading="lazy">
+                                <figcaption>
+                                    Dice Selection
+                                </figcaption>
+                            </figure>
+
+                            <figure>
+                                <img
+                                    src="images/yahtzee-scorecard.png"
+                                    alt="Yahtzee scoring interface"
+                                    loading="lazy">
+                                <figcaption>
+                                    Scoring System
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
                 </div>
 
+                <!-- PLAYCANVAS TAB CONTENT -->
 
-                <div class="featured-info">
+                <div
+                    class="engine-panel" id="playcanvas-panel"
+                    role="tabpanel" aria-labelledby="playcanvas-tab"
+                    tabindex="0" hidden>
 
-                    <div class="project-meta">
-                        <span>UNITY</span>
-                        <span>C#</span>
-                        <span>3D PHYSICS</span>
-                        <span>PERSONAL PROJECT</span>
+                    <div class="playcanvas-intro">
+                        <div>
+                            <div class="project-label">
+                                <span class="status-dot"></span>
+                                PROFESSIONAL GAME DEVELOPMENT
+                            </div>
+
+                            <h3>
+                                Browser-Based Games
+                                with PlayCanvas<span>.</span>
+                            </h3>
+
+                            <p>
+                                A collection of professional browser-based games developed
+                                using PlayCanvas and JavaScript, spanning arcade, card and
+                                word-game genres.
+                            </p>
+
+                            <p>
+                                My work focuses on gameplay programming, interactive systems,
+                                physics-based interactions, responsive user interfaces,
+                                game-state management and performance optimization.
+                            </p>
+                        </div>
+
+                        <div class="playcanvas-stats">
+                            <div>
+                                <strong>5+</strong>
+                                <span>Years of Experience</span>
+                            </div>
+
+                            <div>
+                                <strong id="playcanvas-game-count">
+                                    0
+                                </strong>
+                                <span>Games Showcased</span>
+                            </div>
+
+                            <div>
+                                <strong>2D & 3D</strong>
+                                <span>Browser-Based Games</span>
+                            </div>
+                        </div>
                     </div>
 
-                    <h3>About the Game</h3>
+                    <!-- COMMON COMPANY LINK NOTICE -->
 
-                    <p>
-                        Originally developed in Unity 2019 and subsequently migrated 
-                        to Unity 6.6, Yahtzee 3D is a physics-based dice game inspired
-                        by the classic Yahtzee game, featuring interactive dice 
-                        selection, reroll mechanics, combination-based scoring and 
-                        game-state management.
-                    </p>
-
-                    <h3>Gameplay Features</h3>
-
-                    <ul>
-                        <li>Physics-based dice throwing</li>
-                        <li>Individual dice hold and release</li>
-                        <li>Limited rerolls per turn</li>
-                        <li>Dice face detection</li>
-                        <li>Combination-based scoring system</li>
-                        <li>Round and scorecard management</li>
-                    </ul>
-
-                    <div class="project-status">
-                        Personal Project · In Development
+                    <div class="company-notice">
+                        <div class="notice-icon">i</div>
+                        <div>
+                            <h4>Company-Hosted Game Links</h4>
+                            <p>
+                                These games are hosted on company servers. Due to security or regional
+                                access restrictions, some links may not work in certain locations or 
+                                networks. If a game is inaccessible, you may try accessing it using a VPN.
+                            </p>
+                        </div>
                     </div>
 
-                    <div class="project-buttons">
-                        <a href="https://animeshmat.itch.io/yahtzee-3d" target="_blank" rel="noopener noreferrer"
-                            class="button primary">
-                            Play Game
-                        </a>
+                    <!-- PROJECT GRID -->
 
-                        <a href="https://github.com/animeshmat/Yahtzee-3D" target="_blank" rel="noopener noreferrer"
-                            class="button secondary">
-                            View Source Code
-                        </a>
+                    <div class="playcanvas-projects">
+                        <div class="subsection-heading">
+                            <p class="section-kicker">
+                                PROFESSIONAL PROJECTS
+                            </p>
+                            <h3>Explore Projects<span>.</span></h3>
+                            <p>
+                                Select a game to explore its details and my technical contributions.
+                            </p>
+                        </div>
+                        <div
+                            class="playcanvas-project-grid"
+                            id="playcanvas-project-grid">
+
+                            <!-- Generated by script.js -->
+
+                            <p class="loading-message">
+                                Loading projects...
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- SELECTED PLAYCANVAS PROJECT -->
+
+                    <div
+                        class="media-section playcanvas-detail-section"
+                        id="playcanvas-detail-section">
+
+                        <div class="subsection-heading">
+                            <p class="section-kicker">
+                                SELECTED PROJECT
+                            </p>
+                            <h3>See It In Action<span>.</span></h3>
+                            <p>
+                                Explore the selected game's features and technical contributions.
+                            </p>
+                        </div>
+
+                        <div
+                            id="playcanvas-project-details"
+                            class="playcanvas-project-details">
+                            <!-- Generated by script.js -->
+                        </div>
+                    </div>
+
+                    <!-- OWNERSHIP NOTE -->
+
+                    <div class="ownership-note">
+                        <p>
+                            These projects were developed as part of professional work. Intellectual 
+                            property and ownership rights belong to their respective owners. Project 
+                            descriptions highlight my individual technical contributions.
+                        </p>
                     </div>
                 </div>
             </div>
-
-
-            <!-- GAMEPLAY VIDEO -->
-            <div class="gameplay-video">
-
-                <div class="video-heading">
-
-                    <p class="eyebrow">SEE IT IN ACTION</p>
-
-                    <h3>Gameplay Demo</h3>
-
-                    <p>
-                        Watch the dice mechanics, selection
-                        system and scoring gameplay.
-                    </p>
-
-                </div>
-
-                <video controls preload="metadata" poster="images/yahtzee-main.png">
-
-                    <source src="videos/yahtzee-gameplay.mp4" type="video/mp4">
-
-                    Your browser does not support video playback.
-
-                </video>
-
-            </div>
-
         </section>
 
+        <!-- SKILLS SECTION -->
 
-        <!-- TECHNICAL SKILLS -->
-        <section class="section technical-section" id="technical">
+        <section class="section alternate-section" id="skills">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">
+                        TECHNICAL EXPERTISE
+                    </p>
+                    <h2>Skills<span>.</span></h2>
+                    <p>
+                        Technologies and development areas I work with.
+                    </p>
+                </div>
 
-            <div class="section-heading">
+                <div class="skills-grid">
+                    <article class="skill-card">
+                        <h3>Game Engines</h3>
+                        <ul>
+                            <li>PlayCanvas</li>
+                            <li>Unity</li>
+                            <li>Unreal Engine — Learning</li>
+                        </ul>
+                    </article>
 
-                <p class="eyebrow">TECHNICAL EXPERTISE</p>
+                    <article class="skill-card">
+                        <h3>Programming</h3>
+                        <ul>
+                            <li>JavaScript</li>
+                            <li>C#</li>
+                            <li>C++</li>
+                            <li>Object-Oriented Programming</li>
+                        </ul>
+                    </article>
 
-                <h2>Technical Skills</h2>
+                    <article class="skill-card">
+                        <h3>Gameplay Development</h3>
+                        <ul>
+                            <li>Gameplay Systems</li>
+                            <li>Game-State Management</li>
+                            <li>Scoring Systems</li>
+                            <li>Input Handling</li>
+                            <li>Interactive Mechanics</li>
+                        </ul>
+                    </article>
 
-                <p>
-                    Technologies and development areas
-                    across my professional and personal work.
-                </p>
+                    <article class="skill-card">
+                        <h3>Physics & Interaction</h3>
+                        <ul>
+                            <li>Physics-Based Gameplay</li>
+                            <li>Collision Interactions</li>
+                            <li>Force-Based Movement</li>
+                            <li>Object Interaction</li>
+                        </ul>
+                    </article>
 
+                    <article class="skill-card">
+                        <h3>UI Development</h3>
+                        <ul>
+                            <li>Responsive Game UI</li>
+                            <li>Dynamic UI Systems</li>
+                            <li>Menus and Scoreboards</li>
+                            <li>Desktop and Mobile Layouts</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card">
+                        <h3>Optimization & Tools</h3>
+                        <ul>
+                            <li>Performance Optimization</li>
+                            <li>Draw Call Optimization</li>
+                            <li>Resource Management</li>
+                            <li>Git and GitHub</li>
+                            <li>Visual Studio Code</li>
+                        </ul>
+                    </article>
+                </div>
             </div>
-
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-                    <h3>Game Engines</h3>
-                    <p>PlayCanvas</p>
-                    <p>Unity</p>
-                    <p>Unreal Engine</p>
-                </div>
-
-
-                <div class="skill-card">
-                    <h3>Programming</h3>
-                    <p>JavaScript</p>
-                    <p>C#</p>
-                    <p>C++ — Currently Learning</p>
-                </div>
-
-
-                <div class="skill-card">
-                    <h3>Gameplay Programming</h3>
-                    <p>Game states and scoring</p>
-                    <p>Card-game mechanics</p>
-                    <p>Input handling and physics</p>
-                </div>
-
-
-                <div class="skill-card">
-                    <h3>UI Development</h3>
-                    <p>Responsive PC/mobile layouts</p>
-                    <p>Menus, buttons and popups</p>
-                    <p>Game-state-driven UI</p>
-                </div>
-
-
-                <div class="skill-card">
-                    <h3>Optimization</h3>
-                    <p>Draw calls and memory usage</p>
-                    <p>JavaScript performance</p>
-                    <p>Loading and object management</p>
-                </div>
-
-
-                <div class="skill-card">
-                    <h3>3D & Interactive Content</h3>
-                    <p>3D animation and rigging</p>
-                    <p>Visual effects</p>
-                    <p>VR and interactive experiences</p>
-                </div>
-
-            </div>
-
         </section>
 
+        <!-- EXPERIENCE SECTION -->
 
-        <!-- PROFESSIONAL EXPERIENCE -->
         <section class="section" id="experience">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">CAREER JOURNEY</p>
-
-                <h2>Professional Experience</h2>
-
-                <p>
-                    My professional journey across
-                    game development, animation and
-                    interactive applications.
-                </p>
-
-            </div>
-
-
-            <div class="experience-item">
-
-                <div class="experience-header">
-
-                    <div>
-                        <h3>Game Developer — Evozone Technolabs</h3>
-                        <p class="experience-duration">
-                            August 2021 – Present
-                        </p>
-                    </div>
-
-                    <span class="experience-tag">
-                        Game Development
-                    </span>
-
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">
+                        PROFESSIONAL JOURNEY
+                    </p>
+                    <h2>Experience<span>.</span></h2>
+                    <p>
+                        Professional experience across game development, interactive
+                        applications and digital content.
+                    </p>
                 </div>
 
-                <ul>
-                    <li>
-                        Develop browser-based 3D games using
-                        PlayCanvas and JavaScript.
-                    </li>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">
+                                AUG 2021 – PRESENT
+                            </span>
+                            <h3>Game Development</h3>
+                            <p class="timeline-company">
+                                Evozone Technolabs
+                            </p>
+                            <p>
+                                Professional browser-based game development using PlayCanvas 
+                                and JavaScript, including gameplay systems, interactive 
+                                mechanics, responsive UI and game optimization.
+                            </p>
+                        </div>
+                    </article>
 
-                    <li>
-                        Implement gameplay mechanics, scoring
-                        systems, game states and input handling.
-                    </li>
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">
+                                FEB 2020 – JUL 2021
+                            </span>
+                            <h3>3D Animator & Unity Artist</h3>
+                            <p class="timeline-company">
+                                Atthah Infomedia
+                            </p>
+                            <p>
+                                Worked on 3D animation and rigging for Unity-based AR games, 
+                                collaborating with game designers to integrate animations 
+                                into gameplay. Also supported developers with Unity and C# 
+                                coding tasks and gameplay-related implementation.
+                            </p>
+                        </div>
+                    </article>
 
-                    <li>
-                        Develop responsive game interfaces
-                        for PC and mobile resolutions.
-                    </li>
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">
+                                SEP 2018 – FEB 2020
+                            </span>
+                            <h3>3D Animator & Unity Artist</h3>
+                            <p class="timeline-company">
+                                Rams Creative
+                            </p>
+                            <p>
+                                Worked with Unity alongside 3D animation, asset creation, interactive
+                                content and development support.
+                            </p>
+                        </div>
+                    </article>
 
-                    <li>
-                        Implement physics interactions,
-                        restart/reset flows and UI functionality.
-                    </li>
-
-                    <li>
-                        Currently contributing to an
-                        Unreal Engine card-game project
-                        using C++.
-                    </li>
-                </ul>
-
-            </div>
-
-
-            <div class="experience-item">
-
-                <div class="experience-header">
-
-                    <div>
-                        <h3>3D Animator & Unity Artist — Atthah Infomedia</h3>
-                        <p class="experience-duration">
-                            February 2020 – July 2021
-                        </p>
-                    </div>
-
-                    <span class="experience-tag">
-                        Unity
-                    </span>
-
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">
+                                EARLIER EXPERIENCE
+                            </span>
+                            <h3>Animation, Design & Interactive Media</h3>
+                            <p class="timeline-company">
+                                PCube · Creative Colours Studio ·
+                                CoreApps Lab · DWall Techno Soft
+                            </p>
+                            <p>
+                                Earlier professional experience across animation, visual effects, 3D 
+                                design, interactive content, Unity-based work and business analysis.
+                            </p>
+                        </div>
+                    </article>
                 </div>
-
-                <ul>
-                    <li>
-                        Created and integrated 3D animations
-                        into Unity-based games.
-                    </li>
-
-                    <li>
-                        Supported developers with Unity/C#
-                        code while working in an animation-focused role.
-                    </li>
-
-                    <li>
-                        Worked on animation, rigging and
-                        gameplay-related integration.
-                    </li>
-                </ul>
-
             </div>
-
-
-            <div class="experience-item">
-
-                <div class="experience-header">
-
-                    <div>
-                        <h3>3D Animator & Unity Artist — Rams Creative</h3>
-                        <p class="experience-duration">
-                            September 2018 – February 2020
-                        </p>
-                    </div>
-
-                </div>
-
-                <ul>
-                    <li>
-                        Created and integrated character,
-                        environment and asset animations
-                        for Unity projects.
-                    </li>
-
-                    <li>
-                        Worked across 3D animation and
-                        game-asset production.
-                    </li>
-                </ul>
-
-            </div>
-
-
-            <details class="earlier-experience">
-
-                <summary>
-                    View Earlier Professional Experience
-                </summary>
-
-                <div class="earlier-experience-content">
-
-                    <h3>2D Animator & VFX Artist — PCube</h3>
-                    <p class="experience-duration">
-                        November 2017 – September 2018
-                    </p>
-                    <p>
-                        Created 2D educational story videos,
-                        interactive motivational videos
-                        and visual effects content.
-                    </p>
-
-                    <h3>3D Animator & 3D Artist — Creative Colours Studio</h3>
-                    <p class="experience-duration">
-                        September 2016 – November 2017
-                    </p>
-                    <p>
-                        Created architectural models,
-                        walkthroughs, 3D animations and
-                        AR visiting cards using Unity and Vuforia.
-                    </p>
-
-                    <h3>3D Artist & Designer — CoreApps Lab</h3>
-                    <p class="experience-duration">
-                        August 2015 – September 2016
-                    </p>
-                    <p>
-                        Created 3D product designs,
-                        showcase videos and worked on
-                        small Unity freelance projects.
-                    </p>
-
-                    <h3>Business Analyst — DWall Techno Soft</h3>
-                    <p class="experience-duration">
-                        November 2014 – July 2015
-                    </p>
-                    <p>
-                        Handled client communication,
-                        project requirements and
-                        coordination with design teams.
-                    </p>
-
-                </div>
-
-            </details>
-
         </section>
 
 
-        <!-- ADDITIONAL PROJECTS -->
-        <section class="section additional-projects">
+        <!-- ABOUT SECTION -->
 
-            <div class="section-heading">
+        <section class="section alternate-section" id="about">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-kicker">
+                        BEHIND THE PROJECTS
+                    </p>
+                    <h2>About Me<span>.</span></h2>
+                </div>
 
-                <p class="eyebrow">ADDITIONAL PROJECTS</p>
+                <div class="about-content">
+                    <p>
+                        I am a game developer with more than five years of experience in game development 
+                        and a broader professional background spanning animation, interactive media and 
+                        digital content.
+                    </p>
+                    <p>
+                        My primary experience is in PlayCanvas and JavaScript, where I work on browser-based 
+                        3D games, gameplay systems, interactive mechanics and responsive interfaces.
+                    </p>
+                    <p>
+                        I have also worked with Unity-based AR and VR projects, combining animation expertise 
+                        with development support and gameplay integration. I am currently expanding my Unreal 
+                        Engine and C++ skills.
+                    </p>
 
-                <h2>Other Interactive Experiences</h2>
-
-                <p>
-                    Selected work from my broader
-                    game development and creative career.
-                </p>
-
+                    <a href="downloads/Animesh-Mathur-Resume.pdf"
+                       class="btn btn-outline"
+                       download>
+                        Download My Résumé
+                        <span>↓</span>
+                    </a>
+                </div>
             </div>
-
-
-            <div class="additional-grid">
-
-                <div class="additional-card">
-
-                    <h3>Arcade Games</h3>
-
-                    <p>
-                        Bowling, ice hockey and darts
-                        projects involving gameplay,
-                        physics, scoring, input handling
-                        and camera behaviour.
-                    </p>
-
-                </div>
-
-
-                <div class="additional-card">
-
-                    <h3>Card Games</h3>
-
-                    <p>
-                        Blackjack, Baccarat and other
-                        browser-based card games involving
-                        gameplay mechanics, UI and
-                        state-driven systems.
-                    </p>
-
-                </div>
-
-
-                <div class="additional-card">
-
-                    <h3>Word Puzzle Games</h3>
-
-                    <p>
-                        Multiple browser-based
-                        word-puzzle game projects.
-                    </p>
-
-                </div>
-
-
-                <div class="additional-card">
-
-                    <h3>Samsung Galaxy Fold & Flip VR</h3>
-
-                    <p>
-                        Independently created animations
-                        for the Samsung Galaxy Fold
-                        and Flip VR launch experience.
-                    </p>
-
-                </div>
-
-
-                <div class="additional-card">
-
-                    <h3>Indian Army VR Project</h3>
-
-                    <p>
-                        Created animations and worked
-                        on-site as an interface between
-                        the client and the development team.
-                    </p>
-
-                </div>
-
-            </div>
-
         </section>
 
+        <!-- CONTACT SECTION -->
 
-        <!-- ABOUT ME -->
-        <section class="section about-section" id="about">
-
-            <div class="section-heading">
-
-                <p class="eyebrow">ABOUT ME</p>
-
-                <h2>A Little About Myself</h2>
-
-            </div>
-
-            <div class="about-content">
-
-                <p>
-                    I'm a Game Developer with over five years
-                    of game-development experience and more
-                    than eleven years of overall professional
-                    experience across game development,
-                    animation and interactive content creation.
-                </p>
-
-                <p>
-                    My primary professional experience is
-                    with PlayCanvas, developing browser-based
-                    3D games using JavaScript. My work involves
-                    translating designer-provided gameplay
-                    requirements, UI designs and assets into
-                    functional game experiences.
-                </p>
-
-                <p>
-                    I have also worked with Unity-based
-                    projects, combining animation expertise
-                    with development support and gameplay
-                    integration. I am currently expanding
-                    my Unreal Engine and C++ skills.
-                </p>
-
-                <p>
-                    I enjoy implementing gameplay mechanics,
-                    building interactive systems and solving
-                    technical challenges involved in
-                    bringing game concepts to life.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT -->
         <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="contact-content">
+                    <p class="section-kicker">
+                        LET'S CONNECT
+                    </p>
+                    <h2>
+                        Let's build something
+                        <span>Great.</span>
+                    </h2>
+                    <p>
+                        Interested in discussing game development, gameplay programming
+                        or professional opportunities?
+                    </p>
 
-            <p class="eyebrow">GET IN TOUCH</p>
+                    <div class="contact-actions">
+                        <a href="mailto:Animesh.mat@gmail.com"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-primary">
+                            Email Me
+                            <span>↗</span>
+                        </a>
 
-            <h2>Let's Build Something Great.</h2>
-
-            <p>
-                Interested in discussing game development
-                opportunities or collaborating on a project?
-                Feel free to get in touch.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="mailto:Animesh.mat@gmail.com" class="button primary">
-                    Email Me
-                </a>
-
-                <a href="https://github.com/animeshmat" target="_blank" rel="noopener noreferrer"
-                    class="button secondary">
-                    GitHub
-                </a>
-
-                <!-- Replace with your LinkedIn profile ->
-                <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer" class="button secondary">
-                    LinkedIn
-                </a>-->
-
+                        <a href="https://github.com/animeshmat"
+                           rel="noopener noreferrer"
+                           class="btn btn-outline">
+                            GitHub Profile
+                            <span>↗</span>
+                        </a>
+                    </div>
+                </div>
             </div>
-
         </section>
-
     </main>
 
-
     <!-- FOOTER -->
-    <footer>
 
-        <p>
-            © <span id="year"></span> Animesh Mathur.
-            All rights reserved.
-        </p>
-
-        <p>Game Developer Portfolio</p>
-
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo footer-logo">
+                <span class="logo-icon">AM.</span>
+                <span>Game Developer</span>
+            </a>
+            <p>
+                © <span id="year"></span>
+                Animesh Mathur. All rights reserved.
+            </p>
+            <a href="#home" class="back-to-top">
+                Back to Top ↑
+            </a>
+        </div>
     </footer>
-
-
-    <script src="script.js"></script>
-
 </body>
-
 </html>
