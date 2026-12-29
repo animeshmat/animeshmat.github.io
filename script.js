@@ -7,13 +7,13 @@
         language: "JavaScript",
         genre: "Word Games",
         projectType: "Professional",
-        thumbnail: "",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/wordido/assets/images/logo.png",
         gameUrl:"https://demo.gtgnetwork.com/games/wordido/",
         description:
-            "Wordido is a browser-based word game developed using PlayCanvas and JavaScript, featuring interactive gameplay and user interface implementation.",
+            "A fast-paced word game with a goal of building your biggest streak! You'll be given 5 letters with the aim to create any 3, 4 or 5 letter word. Enter a correct word to move on and build your streak! Pick between Easy or Hard to change your time limit for each game!",
 
         shortDescription:
-            "A browser-based word game featuring complete development and UI implementation.",
+            "Build your word streak! Create 3–5 letter words from five given letters and beat the clock in Easy or Hard mode.",
 
         tags: [
             "PlayCanvas",
@@ -35,19 +35,19 @@
         video: ""
     },
     {
-        id: "blackJack",
+        id: "blackjack",
         title: "Black Jack",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Card Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/blackjack/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/blackjack/",
         description:
-            "It challenges you to reach the highest bank balance possible. Starting with 100 coins, you'll put your skills to the test as you aim to beat the dealer.",
+            "Blackjack challenges you to reach the highest bank balance possible. Starting with 100 coins, you'll put your skills to the test as you aim to beat the dealer. Make smart decisions and hit the jackpot with a hand value of exactly 21 for bonus coins. This classic card game is your chance to become a master of strategy and luck.",
 
         shortDescription:
-            "It challenges you to reach the highest bank balance possible. Starting with 100 coins, you'll put your skills to the test as you aim to beat the dealer..",
+            "Beat the dealer, grow your coin balance, and hit exactly 21 for bonus rewards in this classic game of strategy and luck!",
 
         tags: [
             "PlayCanvas",
@@ -70,19 +70,19 @@
         video: ""
     },
     {
-        id: "picturePursuit",
+        id: "picture-pursuit",
         title: "Picture Pursuit",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Puzzle Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/picture-pursuit/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/picture-pursuit/",
         description:
-            "Solve fragmented images against the clock to reveal the picture.",
+            "Unleash your skills, piece by piece. Solve fragmented images against the clock to reveal the picture and earn your highest score. Can you master the pursuit?",
 
         shortDescription:
-            "Solve fragmented images against the clock to reveal the picture.",
+            "Solve fragmented images against the clock, reveal the hidden picture, and chase your highest score!",
 
         tags: [
             "PlayCanvas",
@@ -105,19 +105,19 @@
         video: ""
     },
     {
-        id: "clearTheDeck",
+        id: "clear-the-deck",
         title: "Clear The Deck",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Card Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/clear-the-deck/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/clear-the-deck/",
         description:
-            "Predict whether the next card drawn will be over or under than the selected card.",
+            "Experience the thrill of our captivating card game Clear the Deck! Predict whether the next card drawn will be over or under than the selected card. Test your intuition, challenge your luck, and aim for your highest score in this addictive card game!",
 
         shortDescription:
-            "Predict whether the next card drawn will be over or under than the selected card.",
+            "Predict whether the next card will be higher or lower, test your luck, and aim for your highest score in this addictive card game!",
 
         tags: [
             "PlayCanvas",
@@ -140,19 +140,19 @@
         video: ""
     },
     {
-        id: "pokerHands",
+        id: "poker-hands",
         title: "Poker Hands",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Card Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/poker-hands/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/poker-hands/",
         description:
-            "Arrange cards in the best way possible across 5 different rows as you receive each card in succession.",
+            "Play Poker Hands and build your winning strategy! Arrange cards in the best way possible across 5 different rows as you receive each card in succession. A unique amount of points is awarded for a completed hand. Are you ready to take on the challenge and try to achieve the elusive royal flush?",
 
         shortDescription:
-            "Arrange cards in the best way possible across 5 different rows as you receive each card in succession.",
+            "Arrange cards across five rows, build winning poker hands, and score big as you chase the elusive royal flush!",
 
         tags: [
             "PlayCanvas",
@@ -181,13 +181,13 @@
         language: "JavaScript",
         genre: "Card Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/baccarat/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/baccarat/",
         description:
-            "Bet on the Player, Banker, or Tie, and challenge your intuition against the dealer.",
+            "Step into the world of Baccarat, an enthralling card game that offers timeless excitement. Bet on the Player, Banker, or Tie, and challenge your intuition against the dealer. With straightforward gameplay, Baccarat provides a thrilling casino experience for players of all levels.",
 
         shortDescription:
-            "Bet on the Player, Banker, or Tie, and challenge your intuition against the dealer.",
+            "Bet on Player, Banker, or Tie in this classic card game and test your luck with every hand!",
 
         tags: [
             "PlayCanvas",
@@ -210,19 +210,19 @@
         video: ""
     },
     {
-        id: "wordSlide",
+        id: "word-slide",
         title: "Word Slide",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Word Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/word-slide/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/word-slide/",
         description:
-            "It is a fast-paced word puzzle game that challenges players to quickly rotate columns and align letters in the middle row to form words.",
+            "Word Slide is a fast-paced word puzzle game that challenges players to quickly rotate columns and align letters in the middle row to form words. Select from 4, 5, or 6 letter game options, and think swiftly under the time pressure to create as many words as you can. Speed and wit are your tools!",
 
         shortDescription:
-            "It is a fast-paced word puzzle game that challenges players to quickly rotate columns and align letters in the middle row to form words.",
+            "Rotate columns, align letters to form words, and beat the clock in this fast-paced puzzle challenge!",
 
         tags: [
             "PlayCanvas",
@@ -245,19 +245,19 @@
         video: ""
     },
     {
-        id: "hexaPuzzle",
+        id: "hexa-puzzle",
         title: "Hexa Puzzle",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Puzzle Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/hexa-puzzle-progression/v7/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/hexa-puzzle/",
         description:
-            "Strategically place hexagonal pieces onto the rotating grid to fit them perfectly and uncover hidden medieval objects.",
+            "Prepare for an addictive challenge in HexaPuzzle, a fusion of Tetris and jigsaw puzzle – the ultimate test of your puzzle-solving skills, set in a medieval realm. Strategically place hexagonal pieces onto the rotating grid to fit them perfectly and uncover hidden medieval objects. Can you conquer each level, earn high scores, and reveal the secrets of the past before time runs out?",
 
         shortDescription:
-            "Strategically place hexagonal pieces onto the rotating grid to fit them perfectly and uncover hidden medieval objects.",
+            "Place hexagonal pieces, complete the rotating grid, and uncover hidden medieval treasures in this thrilling puzzle challenge!",
 
         tags: [
             "PlayCanvas",
@@ -280,19 +280,19 @@
         video: ""
     },
     {
-        id: "wordMeshedi",
-        title: "Word Meshedi",
+        id: "word-mesh",
+        title: "Word Mesh",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Word Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/word-mesh/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/word-mesh/",
         description:
-            "Challenges players to craft four words from a jumbled hashtag-style grid, using clues from letters color highlight",
+            "Word Mesh' challenges players to craft four words from a jumbled hashtag-style grid, using clues from letters colored in yellow to indicate correct letters in the wrong spot, and green for letters in the correct position. With only 24 moves to secure victory, strategy and wit are essential to unravel the words in the fewest moves possible. Perfect for puzzle enthusiasts seeking a blend of challenge and strategy.",
 
         shortDescription:
-            "Challenges players to craft four words from a jumbled hashtag-style grid, using clues from letters color highlight",
+            "Unravel four hidden words in a hashtag-style grid using color clues and smart guesses. Solve them in just 24 moves!",
 
         tags: [
             "PlayCanvas",
@@ -315,19 +315,19 @@
         video: ""
     },
     {
-        id: "cosmicConnect",
+        id: "cosmic-connect",
         title: "Word Slide",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Word Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/cosmic-connect/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/cosmic-connect/",
         description:
-            "A dot-connecting puzzle adventure",
+            "Blast off into a galactic puzzle adventure with Cosmic Connect! The ultimate dot-connecting puzzle adventure. Navigate through a galaxy of celestial icons as you connect the dots on a challenging grid. Plan to find the most efficient paths, but beware—each level offers a limited number of moves. Can you master the cosmos and complete the celestial patterns?",
 
         shortDescription:
-            "A dot-connecting puzzle adventure",
+            "Connect celestial dots, find the smartest paths, and complete cosmic patterns with limited moves in this galactic puzzle challenge!",
 
         tags: [
             "PlayCanvas",
@@ -350,19 +350,19 @@
         video: ""
     },
     {
-        id: "pingPongPro",
+        id: "ping-pong-pro",
         title: "Ping Pong Pro",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Arcade Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/ping-pong-pro/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/ping-pong-pro/",
         description:
-            "A table tennis showdown with AI opponents",
+            "Step into the fast-paced world of Ping Pong Pro, the ultimate table tennis showdown! With smooth controls, realistic ball physics, and challenging AI opponents, every match is a test of reflexes and strategy. Swipe, spin, and smash your way to 11 points to claim victory—do you have what it takes to become a Ping Pong Pro?",
 
         shortDescription:
-            "A table tennis showdown with AI opponents",
+            "Swipe, spin, and smash your way to 11 points in fast-paced table tennis matches. Outsmart opponents and become the Ping Pong Pro!",
 
         tags: [
             "PlayCanvas",
@@ -385,19 +385,19 @@
         video: ""
     },
     {
-        id: "airHockey",
+        id: "air-hockey",
         title: "Air Hockey Showdown",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Word Games",
         projectType: "Professional",
-        thumbnail: "",
-        gameUrl:"",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/air-hockey/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/air-hockey",
         description:
-            "Take on AI opponents, swipe and smash the puck, and be the first to score 7 points, with fast-paced gameplay",
+            "Get ready for nonstop action in Air Hockey Showdown, the ultimate test of speed and precision! Take on fierce AI opponents, swipe and smash the puck, and be the first to score 7 points. With fast-paced gameplay and thrilling rebounds, every match keeps you on the edge of your seat. Can you claim the crown and dominate the table?",
 
         shortDescription:
-            "Take on AI opponents, swipe and smash the puck, and be the first to score 7 points, with fast-paced gameplay",
+            "Swipe, smash, and outscore fierce AI opponents in this fast-paced air hockey showdown. Be the first to 7 points and claim victory!",
 
         tags: [
             "PlayCanvas",
@@ -420,8 +420,78 @@
         video: ""
     },
     {
-        id: "oneShot",
+        id: "one-shot-challenge",
         title: "One Shot Challengee",
+        engine: "PlayCanvas",
+        language: "JavaScript",
+        genre: "Acrade Games",
+        projectType: "Professional",
+        thumbnail: "",
+        gameUrl:"https://demo.gtgnetwork.com/games/one-shot-challenge",
+        description:
+            "Take on the One Shot Challenge, where precision is the key to success. Each level introduces new obstacles that stand between you and the bucket. Carefully line up your shot, judge the perfect angle, and launch the ball with confidence. As the challenges grow tougher, only sharp focus and accurate aim will lead you to victory. Can you conquer every stage in a single shot?",
+
+        shortDescription:
+            "Aim carefully, master the perfect shot, and overcome challenging obstacles to sink the ball in one shot per level!",
+
+        tags: [
+            "PlayCanvas",
+            "JavaScript",
+            "Card Games",
+            "UI Development",
+            "Gameplay Programming"
+        ],
+
+        contributions: [
+            "Collaborated in a two-developer team",
+            "Gameplay programming",
+            "UI implementation",
+            "Game state management",
+            "Gameplay debugging and optimization"
+        ],
+
+        features: [],
+        screenshots: [],
+        video: ""
+    },
+    /*{
+        id: "betmgm-dice-bingo",
+        title: "Betmgm Dice Bingo",
+        engine: "PlayCanvas",
+        language: "JavaScript",
+        genre: "Acrade Games",
+        projectType: "Professional",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/betmgm-dice-bingo/assets/images/logo.png",
+        gameUrl:"",
+        description:
+            "Shoot a ball into a bucket avoiding obstacles",
+
+        shortDescription:
+            "Shoot a ball into a bucket avoiding obstacles",
+
+        tags: [
+            "PlayCanvas",
+            "JavaScript",
+            "Card Games",
+            "UI Development",
+            "Gameplay Programming"
+        ],
+
+        contributions: [
+            "Collaborated in a two-developer team",
+            "Gameplay programming",
+            "UI implementation",
+            "Game state management",
+            "Gameplay debugging and optimization"
+        ],
+
+        features: [],
+        screenshots: [],
+        video: ""
+    },*/
+    {
+        id: "tilt-to-drop",
+        title: "Tilt To Drop",
         engine: "PlayCanvas",
         language: "JavaScript",
         genre: "Acrade Games",
@@ -429,10 +499,45 @@
         thumbnail: "",
         gameUrl:"",
         description:
-            "Shoot a ball into a bucket avoiding obstacles",
+            "Tilt and navigate the maze to guide the ball through and reach the goal. Test your precision, timing, and control in this fun puzzle challenge!",
 
         shortDescription:
-            "Shoot a ball into a bucket avoiding obstacles",
+            "Tilt the maze, dop the ball",
+
+        tags: [
+            "PlayCanvas",
+            "JavaScript",
+            "Card Games",
+            "UI Development",
+            "Gameplay Programming"
+        ],
+
+        contributions: [
+            "Collaborated in a two-developer team",
+            "Gameplay programming",
+            "UI implementation",
+            "Game state management",
+            "Gameplay debugging and optimization"
+        ],
+
+        features: [],
+        screenshots: [],
+        video: ""
+    },
+    {
+        id: "grand-cipher",
+        title: "Grand Cipher",
+        engine: "PlayCanvas",
+        language: "JavaScript",
+        genre: "Acrade Games",
+        projectType: "Professional",
+        thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/grand-cipher/assets/images/logo.png",
+        gameUrl:"https://demo.gtgnetwork.com/games/grand-cipher",
+        description:
+            "Grand Cipher is a fun and challenging word game where players must create as many words as possible from a 9-letter grid before the timer runs out. The center letter, which is bolded, must be used in all word combinations. Players are allowed to use each letter in the grid only once. The minimum number of letters allowed in a word is 4. This game is perfect for word enthusiasts so get ready to test your word-forming abilities and become a champion in Grand Cipher!",
+
+        shortDescription:
+            "Create as many words as possible from a 9-letter grid using the center letter in every word. Beat the clock and boost your score!",
 
         tags: [
             "PlayCanvas",
