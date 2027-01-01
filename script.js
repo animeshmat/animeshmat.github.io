@@ -87,7 +87,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Puzzle Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -227,7 +227,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Word Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -262,7 +262,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Puzzle Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -297,7 +297,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Word Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -316,10 +316,10 @@
     },
     {
         id: "cosmic-connect",
-        title: "Word Slide",
+        title: "Cosmic Connect",
         engine: "PlayCanvas",
         language: "JavaScript",
-        genre: "Word Games",
+        genre: "Puzzle Games",
         projectType: "Professional",
         thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/cosmic-connect/assets/images/logo.png",
         gameUrl:"https://demo.gtgnetwork.com/games/cosmic-connect/",
@@ -332,7 +332,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Puzzle Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -367,7 +367,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Arcade Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -389,7 +389,7 @@
         title: "Air Hockey Showdown",
         engine: "PlayCanvas",
         language: "JavaScript",
-        genre: "Word Games",
+        genre: "Arcade Games",
         projectType: "Professional",
         thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/air-hockey/assets/images/logo.png",
         gameUrl:"https://demo.gtgnetwork.com/games/air-hockey",
@@ -402,7 +402,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Arcade Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -421,10 +421,10 @@
     },
     {
         id: "one-shot-challenge",
-        title: "One Shot Challengee",
+        title: "One Shot Challenge",
         engine: "PlayCanvas",
         language: "JavaScript",
-        genre: "Acrade Games",
+        genre: "Arcade Games",
         projectType: "Professional",
         thumbnail: "",
         gameUrl:"https://demo.gtgnetwork.com/games/one-shot-challenge",
@@ -437,7 +437,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Arcade Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -459,7 +459,7 @@
         title: "Betmgm Dice Bingo",
         engine: "PlayCanvas",
         language: "JavaScript",
-        genre: "Acrade Games",
+        genre: "Arcade Games",
         projectType: "Professional",
         thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/betmgm-dice-bingo/assets/images/logo.png",
         gameUrl:"",
@@ -494,10 +494,10 @@
         title: "Tilt To Drop",
         engine: "PlayCanvas",
         language: "JavaScript",
-        genre: "Acrade Games",
+        genre: "Arcade Games",
         projectType: "Professional",
         thumbnail: "",
-        gameUrl:"",
+        gameUrl:"https://demo.gtgnetwork.com/games/daily-games/tilt-to-drop/",
         description:
             "Tilt and navigate the maze to guide the ball through and reach the goal. Test your precision, timing, and control in this fun puzzle challenge!",
 
@@ -507,7 +507,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Arcade Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -529,7 +529,7 @@
         title: "Grand Cipher",
         engine: "PlayCanvas",
         language: "JavaScript",
-        genre: "Acrade Games",
+        genre: "Word Games",
         projectType: "Professional",
         thumbnail: "https://cdn.geniusgames.com.au/gtg-arcade-demo-games/grand-cipher/assets/images/logo.png",
         gameUrl:"https://demo.gtgnetwork.com/games/grand-cipher",
@@ -542,7 +542,7 @@
         tags: [
             "PlayCanvas",
             "JavaScript",
-            "Card Games",
+            "Word Games",
             "UI Development",
             "Gameplay Programming"
         ],
@@ -1025,6 +1025,47 @@ function createProjectDetails(project) {
     `;
 }
 
+function getPlayCanvasGenres() {
+    const genres = [];
+
+    playcanvasProjects.forEach((project) => {
+        if (
+            project.genre
+            && !genres.includes(project.genre)
+        ) {
+            genres.push(project.genre);
+        }
+    });
+
+    return genres;
+}
+
+function createGameFilterButton(
+    label,
+    value,
+    isActive
+) {
+    return `
+        <button
+            type="button"
+            class="game-filter${isActive ? " active" : ""}"
+            data-genre-filter="${escapeHTML(value)}"
+            aria-pressed="${isActive ? "true" : "false"}">
+            ${escapeHTML(label)}
+        </button>
+    `;
+}
+
+function sortPlayCanvasProjects(projects) {
+    return projects.slice().sort((first, second) =>
+        first.title.localeCompare(
+            second.title,
+            undefined,
+            { sensitivity: "base" }
+        )
+    );
+}
+
 function initializePlayCanvasProjects() {
     const projectGrid =
         document.getElementById(
@@ -1046,6 +1087,11 @@ function initializePlayCanvasProjects() {
             "playcanvas-detail-section"
         );
 
+    const filterBar =
+        document.getElementById(
+            "playcanvas-game-filters"
+        );
+
     if (!projectGrid || !projectDetails) {
         return;
     }
@@ -1056,6 +1102,10 @@ function initializePlayCanvasProjects() {
     }
 
     if (playcanvasProjects.length === 0) {
+        if (filterBar) {
+            filterBar.hidden = true;
+        }
+
         projectGrid.innerHTML = `
             <p class="empty-message">
                 More professional projects
@@ -1070,12 +1120,89 @@ function initializePlayCanvasProjects() {
         return;
     }
 
-    projectGrid.innerHTML =
-        playcanvasProjects
-            .map(createProjectCard)
-            .join("");
+    let activeGenre = "all";
+    let selectedProjectId =
+        sortPlayCanvasProjects(
+            playcanvasProjects
+        )[0].id;
 
-    let selectedProjectId = playcanvasProjects[0].id;
+    function getVisibleProjects() {
+        const filteredProjects =
+            activeGenre === "all"
+                ? playcanvasProjects
+                : playcanvasProjects.filter(
+                    (project) =>
+                        project.genre === activeGenre
+                );
+
+        return sortPlayCanvasProjects(
+            filteredProjects
+        );
+    }
+
+    function renderFilterButtons() {
+        if (!filterBar) {
+            return;
+        }
+
+        const genres = getPlayCanvasGenres();
+
+        filterBar.innerHTML =
+            createGameFilterButton(
+                "All",
+                "all",
+                activeGenre === "all"
+            )
+            + genres
+                .map((genre) =>
+                    createGameFilterButton(
+                        genre,
+                        genre,
+                        activeGenre === genre
+                    )
+                )
+                .join("");
+    }
+
+    function renderProjectGrid() {
+        const visibleProjects =
+            getVisibleProjects();
+
+        if (visibleProjects.length === 0) {
+            projectGrid.innerHTML = `
+                <p class="empty-message">
+                    No games match this filter.
+                </p>
+            `;
+
+            if (detailSection) {
+                detailSection.hidden = true;
+            }
+
+            return;
+        }
+
+        if (detailSection) {
+            detailSection.hidden = false;
+        }
+
+        projectGrid.innerHTML =
+            visibleProjects
+                .map(createProjectCard)
+                .join("");
+
+        const selectedIsVisible =
+            visibleProjects.some(
+                (project) =>
+                    project.id === selectedProjectId
+            );
+
+        selectProject(
+            selectedIsVisible
+                ? selectedProjectId
+                : visibleProjects[0].id
+        );
+    }
 
     function selectProject(
         projectId,
@@ -1168,7 +1295,34 @@ function initializePlayCanvasProjects() {
         }
     );
 
-    selectProject(selectedProjectId);
+    if (filterBar) {
+        filterBar.addEventListener(
+            "click",
+            (event) => {
+                const button =
+                    event.target.closest(
+                        "[data-genre-filter]"
+                    );
+
+                if (
+                    !button
+                    || button.dataset.genreFilter
+                        === activeGenre
+                ) {
+                    return;
+                }
+
+                activeGenre =
+                    button.dataset.genreFilter;
+
+                renderFilterButtons();
+                renderProjectGrid();
+            }
+        );
+    }
+
+    renderFilterButtons();
+    renderProjectGrid();
 }
 
 function initializeMobileNavigation() {
